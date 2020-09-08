@@ -4,7 +4,7 @@ Komorebi (lit. The interplay between light and leaves when sunlight shines throu
 
 ## How do I use Komorebi?
 
-Once you've installed the application, simply launch it from your launcher. It will replace your desktop wallpaper with application and should immediately display the default wallpaper. 
+Once you've installed the application, simply launch it from your launcher. It will replace your desktop wallpaper with a border-less application and should immediately display the default wallpaper.
 
 This is easiest to see if you've minimised or closed all other applications first!
 
